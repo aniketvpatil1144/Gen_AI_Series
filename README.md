@@ -41,7 +41,7 @@ Every concept has a diagram or chart, and most pages have **working Python code 
 
 ## More free notes
 - 📊 [Data Analyst Series](https://github.com/aniketvpatil1144/Data_Analyst_Series) (21 notes)
-- 🛠️ [Data Engineer Series](https://github.com/aniketvpatil1144/Data_Engineer_Series) (34 notes)
+- 🛠️ [Data Engineer Series](https://github.com/aniketvpatil1144/Data_Engineering_Series) (34 notes)
 - 🤖 [Data Science Series](https://github.com/aniketvpatil1144/Data_Science_Series) (29 notes)
 
 ---
